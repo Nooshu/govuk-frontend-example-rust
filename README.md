@@ -29,6 +29,8 @@
 >
 > This repository is released under the [MIT Licence](LICENSE). See the licence for the full terms.
 
+**Live demo:** <https://govuk-frontend-example-rust-wktjy6gueq-nw.a.run.app/>
+
 Server-rendered UK government-style service using **Rust**, **Axum**, and **Askama** with **[GOV.UK Frontend](https://frontend.design-system.service.gov.uk/)** as the only UI library — **no** React/Vue/Angular/Svelte.
 
 Component HTML is produced by native Rust renderers that track Frontend macros/`template.njk`. Official `fixtures.json` from the pinned release are the parity contract (**100%** match for every fixture).
